@@ -2,7 +2,7 @@
 
 # Доступные методы
 * `const bool empty() const` - список пуст?
-* `CStrings list()` - [список](CStrings) имён устройств
+* `CStrings list()` - [список](CStrings) имён свойств
 * `bool exists(const string &)` - проверка существования [свойства](CProperty) с заданным именем
 * `CProperty@ get(const string &)` - получение [свойства](CProperty) по имени
 * `CProperty@ get(const uint16 &)` - получение [свойства](CProperty) по индексу
