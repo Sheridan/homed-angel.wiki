@@ -7,5 +7,5 @@
 * `CProperty@ get(const string &)` - получение [свойства](CProperty) по имени
 * `CProperty@ get(const uint16 &)` - получение [свойства](CProperty) по индексу
 * `uint16 size()` - количество [свойств](CProperty) 
-* `CDevice @device()` - родительское [уствройство](CDevice)
+* `CDevice @device()` - родительское [устройство](CDevice)
 * `CEndpoint @endpoint()` - родительский [эндпоинт](CEndpoint). **Внимание!** Если нет такого - вернёт [null](https://www.angelcode.com/angelscript/sdk/docs/manual/doc_script_handle.html#text:null:~:text=if(%20obj_a%20!is-,null,-)%20%7B%7D)
