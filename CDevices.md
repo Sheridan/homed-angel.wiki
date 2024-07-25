@@ -1,7 +1,6 @@
 Содержит в себе объекты [устройств](CDevice)
 
 # Доступные методы
-# Доступные методы
 * `const bool empty() const` - список пуст?
 * `const EDeviceType &type() const` - [тип](EDeviceType) устройств
 * `CStrings list()` - [список](CStrings) имён устройств
